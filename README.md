@@ -6,11 +6,7 @@ An end-to-end financial intelligence platform that combines **statistical anomal
 FinSight AI transforms raw financial data into actionable insights by identifying anomalies, generating contextual investigative questions, and providing interactive visualizations for financial analysis.
 
 
-## 🔗 Related Project
 
-Explore the standalone AI engine responsible for financial anomaly detection and LLM-powered investigative questions using local Llama 3.2.
-
-**[FinSight AI Engine](https://github.com/s-anu/FinSight-AI-Engine)**
 ---
 
 ## Project Overview
@@ -228,3 +224,10 @@ This approach provides:
 FinSight AI demonstrates how statistical analysis, locally hosted Large Language Models, web technologies, and business intelligence tools can be combined to build a privacy-focused financial intelligence system.
 
 The goal is not just to identify financial anomalies, but to make financial analysis more investigative, contextual, and actionable.
+
+
+## 🔗 Related Project
+
+Explore the standalone AI engine responsible for financial anomaly detection and LLM-powered investigative questions using local Llama 3.2.
+
+**[FinSight AI Engine](https://github.com/s-anu/FinSight-AI-Engine)**
