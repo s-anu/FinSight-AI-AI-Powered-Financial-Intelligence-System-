@@ -1,4 +1,4 @@
-# FinSight-AI-AI-Powered-Financial-Intelligence-System
+# FinSight-AI- An AI-Powered Financial Intelligence System
 
 
 An end-to-end financial intelligence platform that combines **statistical anomaly detection, local LLM-powered investigation, a web application, and interactive Power BI dashboards** to help businesses monitor financial performance and investigate unusual financial movements.
